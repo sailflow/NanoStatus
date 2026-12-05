@@ -20,11 +20,11 @@
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "framer-motion": "^14.14.0",
-    "lucide-react": "^1.80.0",
+    "lucide-react": "^1.86.0",
     "react": "^19",
     "react-dom": "^19",
-    "recharts": "^3.11.1",
-    "tailwind-merge": "^3.7.1"
+    "recharts": "^3.11.3",
+    "tailwind-merge": "^3.7.3"
   },
   "devDependencies": {
     "@types/bun": "latest",
